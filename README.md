@@ -23,11 +23,11 @@ At my current role I own development, CI/CD and security for a 17-module healthc
 | Project | What it is | Stack |
 |---|---|---|
 | [**CodeArena**](https://github.com/Anand-8876/coding-round) · [live](https://coding-round.vercel.app) | Online judge with 100 DSA problems, sandboxed Python/JS execution (concurrency-limited worker pool, time/heap limits), Monaco editor and leaderboard | Next.js, Node.js |
+| [**Anand-OS**](https://github.com/Anand-8876/Anand-OS) · [live](https://anand-os.vercel.app) | Browser desktop OS: window manager, Unix-style shell, IndexedDB file system, permission-sandboxed apps and a Claude-powered assistant that drives the OS via tool calls | React, TypeScript, Zustand |
 | [**FitTrack**](https://github.com/Anand-8876/fitness-track) | AI nutrition and fitness tracker: photo → macros with Claude API structured outputs, hashed-token sessions | Next.js, TypeScript, Prisma |
+| [**webscan**](https://github.com/Anand-8876/webscan) | WSTG-aligned, read-only web-app security scanner: headers, exposed files, endpoint discovery, auth and injection signals | Python |
 | [**Rishi Robotics**](https://github.com/Anand-8876/RishiRobotics-Website) | Course and lesson platform: Django REST API + Next.js frontend | Next.js, Django, DRF |
 | [**CamBrain**](https://github.com/Anand-8876/cambrain) | In-browser image classification, object detection and a webcam-trained KNN classifier | React, TensorFlow.js, FastAPI |
-| [**Resume Builder**](https://github.com/Anand-8876/Resume-builder) | Form-driven resume builder with 5 templates and print-to-PDF | Next.js, Tailwind |
-| [**Weather App**](https://github.com/Anand-8876/weather-Application) | City weather, 5-day forecast and trend chart, API key kept server-side | Next.js, Recharts |
 
 ### 🔥 Activity
 
